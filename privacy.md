@@ -16,7 +16,7 @@ The app stores these only on your iPhone or iPad:
 
 - words you save or add yourself, your notes, your review and game progress and your settings;
 - book pages you scan, photos you choose, PDFs you open and stories you type or paste, the text read from them, and audio files you add to a book;
-- photos, text or web pages you send to the app from other apps (such as Photos or Safari) with the Share button. The Share screen keeps them in a folder that only this app can open, until you open them in the app. Ones you do not open are deleted after 7 days.
+- photos, text or web pages you send to the app from other apps (such as Photos or Safari) with the Share button ("Add to Story"). The Share screen keeps them in a folder that only this app can open, until you open the app.
 
 We cannot see any of this. If your device backs itself up to iCloud or a computer, Apple's backup may include this app's data, under Apple's privacy policy. If you make a backup file in the app and share it, you choose where that file goes.
 
