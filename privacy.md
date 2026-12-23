@@ -16,7 +16,7 @@ The app stores these only on your iPhone or iPad:
 
 - words you save or add yourself, your notes, your review and game progress and your settings;
 - book pages you scan, photos you choose, PDFs you open and stories you type or paste, the text read from them, and audio files you add to a book;
-- photos, text or web pages you send to the app from other apps (such as Photos or Safari) with the Share button ("Add to Story"). The Share screen keeps them in a folder that only this app can open, until you open the app.
+- photos, text or web pages you send to the app from other apps (such as Photos or Safari) with the Share button. The Share screen keeps them in a folder that only this app can open, until you open them in the app. If you have not opened them within 7 days, they are deleted the next time you open the app.
 
 We cannot see any of this. If your device backs itself up to iCloud or a computer, Apple's backup may include this app's data, under Apple's privacy policy. If you make a backup file in the app and share it, you choose where that file goes.
 
@@ -48,7 +48,7 @@ The app is made for learners aged 12 and over and for parents who read Chinese b
 
 ## Keeping and deleting your data
 
-Because the app keeps your data only on your device, you control it directly: you can delete any item in the app, or delete the app to remove everything it stored. Laws such as Thailand's PDPA, the EU and UK GDPR and Singapore's PDPA give you rights over your personal data; if you emailed us, you can ask us to delete that email and we will.
+Because the app keeps your data only on your device, you control it directly: you can delete any item in the app, or delete the app to remove all the words, books and photos it stored. Only a small note stays on your device: which free games you have tried, and your last VIP status. Laws such as Thailand's PDPA, the EU and UK GDPR and Singapore's PDPA give you rights over your personal data; if you emailed us, you can ask us to delete that email and we will.
 
 ## Changes
 
